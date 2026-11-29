@@ -101,8 +101,8 @@
     <div class="plans">
       <div class="plan">
         <h3>単発レッスン</h3>
-        <div class="price">7,000<small>円</small></div>
-        <p>まずは1回試したい方、聞きたいことがはっきりしている方に。</p>
+        <div class="price">9,000<small>円</small></div>
+        <p>1回だけ相談したい方、聞きたいことがはっきりしている方に。続けるなら定期（1回あたり6,000円）がおトクです。</p>
       </div>
       <div class="plan">
         <h3>4回チケット</h3>
@@ -110,9 +110,9 @@
         <p>1回あたり6,000円。3か月以内に好きなタイミングで使えます。</p>
       </div>
       <div class="plan">
-        <h3>月2回の定期レッスン</h3>
+        <h3>月2回の定期レッスン <small>おすすめ</small></h3>
         <div class="price">12,000<small>円／月</small></div>
-        <p>毎月自動でお支払い。いつでも解約できます。</p>
+        <p>1回あたり6,000円。毎月自動でお支払い、<strong>いつでも解約OK</strong>（次回更新日の前日まで）。まずは1か月から試せます。</p>
       </div>
       <div class="plan">
         <h3>3か月プラン（6回）</h3>
@@ -166,7 +166,7 @@
 
       <label>プラン<span class="req">必須</span></label>
       <select name="plan" required>
-        <option value="single">単発レッスン（7,000円）</option>
+        <option value="single">単発レッスン（9,000円）</option>
         <option value="ticket4">4回チケット（24,000円）</option>
         <option value="monthly">月2回の定期レッスン（12,000円／月）</option>
         <option value="plan3m">3か月プラン・6回（34,200円）</option>
@@ -209,7 +209,7 @@
       <dt>支払方法</dt><dd>クレジットカード（Stripe）</dd>
       <dt>支払時期</dt><dd>お申し込み時。定期レッスンは毎月自動で課金されます。3か月・6か月プランはお申し込み時に一括でお支払いいただきます</dd>
       <dt>提供時期</dt><dd>お支払い確認後、日程を調整のうえ実施します</dd>
-      <dt>キャンセル・返金</dt><dd>レッスン前日までのご連絡で日程を変更できます。日程が合わない場合は全額返金します。当日のキャンセルは1回分を消化扱いとします。定期レッスンは次回更新日の前日までに解約手続きをしてください。3か月・6か月プランを途中でやめる場合は、お支払い額から「受講済み回数×7,000円（単発料金）」と振込手数料を差し引いた額を返金します。有効期限（3か月プランは4か月、6か月プランは8か月）を過ぎた未受講分は返金できません</dd>
+      <dt>キャンセル・返金</dt><dd>レッスン前日までのご連絡で日程を変更できます。日程が合わない場合は全額返金します。当日のキャンセルは1回分を消化扱いとします。定期レッスンは次回更新日の前日までに解約手続きをしてください。3か月・6か月プランを途中でやめる場合は、お支払い額から「受講済み回数×7,000円」と振込手数料を差し引いた額を返金します。有効期限（3か月プランは4か月、6か月プランは8か月）を過ぎた未受講分は返金できません</dd>
     </dl>
   </div>
 </section>
@@ -220,7 +220,7 @@
   // ===== 設定（ここだけ書き換えてください）=====
   const GAS_URL = "https://script.google.com/macros/s/AKfycbzEVGpj5uz6_PwyfLacKUMFJK8-HxGWvDx9KuGaPgRG1gIVrERQqOJ1gVBy4rjac_69zQ/exec";
   const PAY_LINKS = {
-    single:  "https://buy.stripe.com/7sY3cvc237owc4r57xgYU06",
+    single:  "https://buy.stripe.com/14A5kDd679wEgkH6bBgYU0d",
     ticket4: "https://buy.stripe.com/6oU14neab9wE2tR9nNgYU0c",
     monthly: "https://buy.stripe.com/7sY28rd6738g9WjarRgYU03",
     plan3m:  "https://buy.stripe.com/3cIaEXgijeQY0lJbvVgYU0a",
